@@ -1,0 +1,87 @@
+[
+  {
+    "type": "auto",
+    "condition": "usado",
+    "brand": "Honda",
+    "model": "Civic",
+    "year": 2021,
+    "price": 40000000,
+    "mileage": 40000,
+    "color": "Gris",
+    "description": "Honda Civic Gris",
+    "images": [
+      "/uploads/c7b53320-6ebd-4657-b0bc-31f1a422fd58.jpg"
+    ],
+    "featured": true,
+    "id": "9257c622-548b-422e-853a-473b88fcd15e",
+    "createdAt": "2026-04-27T13:56:34.985Z"
+  },
+  {
+    "id": "demo-001",
+    "type": "auto",
+    "condition": "usado",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "year": 2022,
+    "price": 18500000,
+    "mileage": 45000,
+    "color": "Blanco",
+    "description": "Toyota Corolla 2022 en excelente estado. Un dueño, service al día, full equipo, airbags, ABS, cámara de retroceso. Ideal para uso diario.",
+    "images": [
+      "/corolla.webp"
+    ],
+    "featured": true,
+    "createdAt": "2026-04-01T10:00:00.000Z"
+  },
+  {
+    "id": "demo-002",
+    "type": "auto",
+    "condition": "0km",
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "year": 2026,
+    "price": 22000000,
+    "mileage": 0,
+    "color": "Blanco",
+    "description": "Volkswagen Polo 0km 2026. Recién llegado, sin rodar. Full equipo con pantalla táctil, climatizador, asistente de frenado de emergencia.",
+    "images": [
+      "/vwg_polo.avif"
+    ],
+    "featured": true,
+    "createdAt": "2026-04-05T10:00:00.000Z"
+  },
+  {
+    "id": "demo-003",
+    "type": "moto",
+    "condition": "usado",
+    "brand": "Honda",
+    "model": "CB 300R",
+    "year": 2023,
+    "price": 4200000,
+    "mileage": 12000,
+    "color": "Rojo",
+    "description": "Honda CB 300R 2023. Perfectas condiciones, service realizado, papeles al día. Ideal para ciudad y ruta.",
+    "images": [
+      "/cb300r.jpg"
+    ],
+    "featured": true,
+    "createdAt": "2026-04-10T10:00:00.000Z"
+  },
+  {
+    "id": "demo-004",
+    "type": "auto",
+    "condition": "usado",
+    "brand": "Ford",
+    "model": "Ranger",
+    "year": 2021,
+    "price": 28000000,
+    "mileage": 68000,
+    "color": "Gris",
+    "description": "Ford Ranger XLS 2021. Diesel 3.2, caja manual. Excelente estado, equipada con cámara trasera, asientos de cuero y control de crucero.",
+    "images": [
+      "/ranger.avif"
+    ],
+    "featured": false,
+    "createdAt": "2026-04-12T10:00:00.000Z"
+  }
+]
